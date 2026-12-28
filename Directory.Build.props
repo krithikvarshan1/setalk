@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- The .NET 10 Source Link provider only validates 40-character Git revisions. -->
+    <EnableSourceLink>false</EnableSourceLink>
+  </PropertyGroup>
+</Project>

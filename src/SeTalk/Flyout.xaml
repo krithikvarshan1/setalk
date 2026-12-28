@@ -11,11 +11,11 @@
         </Border.Effect>
         <Grid>
             <StackPanel x:Name="Offer" Orientation="Horizontal">
-                <Button Style="{StaticResource Listen}" Width="98" Padding="0" Click="ListenClick"/>
-                <Button Style="{StaticResource Close}" Margin="5,0,0,0" ToolTip="Dismiss" Click="DismissClick"/>
+                <Button Focusable="False" Style="{StaticResource Listen}" Width="98" Padding="0" Click="ListenClick"/>
+                <Button Focusable="False" Style="{StaticResource Close}" Margin="5,0,0,0" ToolTip="Dismiss" Click="DismissClick"/>
             </StackPanel>
             <StackPanel x:Name="Player" Visibility="Collapsed" Orientation="Horizontal">
-                <Button x:Name="Pause" Style="{StaticResource Action}" Width="40" Padding="0" Click="PauseClick">
+                <Button Focusable="False" x:Name="Pause" Style="{StaticResource Action}" Width="40" Padding="0" Click="PauseClick">
                     <Path x:Name="Symbol" Fill="White" Width="14" Height="14" Stretch="Uniform"/>
                 </Button>
                 <StackPanel Width="104" VerticalAlignment="Center" Margin="12,0">
@@ -24,7 +24,7 @@
                         <Border x:Name="Fill" Width="0" CornerRadius="2" HorizontalAlignment="Left" Background="{StaticResource Accent}"/>
                     </Border>
                 </StackPanel>
-                <Button Style="{StaticResource Action}" Width="36" Height="36" Padding="0" Background="#F3F2FA"
+                <Button Focusable="False" Style="{StaticResource Action}" Width="36" Height="36" Padding="0" Background="#F3F2FA"
                         AutomationProperties.Name="Stop" ToolTip="Stop" Click="StopClick">
                     <Rectangle Fill="{StaticResource Ink}" Width="12" Height="12" RadiusX="2" RadiusY="2"/>
                 </Button>

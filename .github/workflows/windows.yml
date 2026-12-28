@@ -18,7 +18,7 @@ jobs:
       - name: Build Windows app and tests
         run: dotnet build tests/Windows -c Release
       - name: Verify selection, popup focus and Windows speech
-        run: ./tests/Windows/bin/Release/net48/WindowsTests.exe
+        run: ./tests/Windows/bin/Release/net48/WindowsTests.exe --exercise-mouse
       - uses: actions/upload-artifact@v7
         if: always()
         with:
