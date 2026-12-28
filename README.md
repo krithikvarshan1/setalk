@@ -9,14 +9,14 @@ Select text and click **Listen** to hear it read aloud on Windows 11. SeTalk use
 
 ## Get started
 
-1. [Download SeTalk.exe](https://github.com/krithikvarshan1/setalk/releases/latest/download/SeTalk.exe) and save it somewhere you plan to keep it. There is no installer.
+1. [Download SeTalk.exe](https://github.com/krithikvarshan1/setalk/raw/refs/heads/main/dist/SeTalk.exe) and save it somewhere you plan to keep it. There is no installer.
 2. Open **SeTalk.exe** and click **Listen** to try the sample. Pick a voice and speed you find comfortable.
 3. Switch to a browser or text editor. Drag across a paragraph, release the mouse, and click **Listen** beside the selection.
 4. Use **Pause**, **Resume**, or **Stop** near the bottom-right corner of your screen.
 
 Closing the settings window leaves SeTalk running. Click the purple waveform in the system tray to reopen it. Right-click the icon for playback controls or **Exit SeTalk**. **Start with Windows** is optional and off by default.
 
-The executable is unsigned. Windows SmartScreen may warn about an unfamiliar publisher. Verify the SHA-256 hash on the release page or build it yourself below.
+The executable is unsigned. Windows SmartScreen may warn about an unfamiliar publisher. Verify the SHA-256 hash on the [release page](https://github.com/krithikvarshan1/setalk/releases/latest) or build it yourself below.
 
 <details>
 <summary>See voice and reading speed settings</summary>
