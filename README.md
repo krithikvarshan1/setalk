@@ -45,3 +45,7 @@ On an interactive Windows desktop with a desktop voice installed, exit any runni
 dotnet build tests/Windows -c Release
 .\tests\Windows\bin\Release\net48\WindowsTests.exe
 ```
+
+## Contributors
+
+- [Krithikvarshan B (@krithikvarshan1)](https://github.com/krithikvarshan1) · Project creator and maintainer
