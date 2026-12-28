@@ -9,8 +9,8 @@ jobs:
     runs-on: windows-latest
     timeout-minutes: 8
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-dotnet@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-dotnet@v6
         with:
           dotnet-version: 10.0.x
       - name: Test passage splitting and popup placement
@@ -19,12 +19,12 @@ jobs:
         run: dotnet build tests/Windows -c Release
       - name: Verify selection, popup focus and Windows speech
         run: ./tests/Windows/bin/Release/net48/WindowsTests.exe
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: Windows-renderings
           path: artifacts/*.png
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: SeTalk-Windows
           path: src/SeTalk/bin/Release/net48/SeTalk.exe
