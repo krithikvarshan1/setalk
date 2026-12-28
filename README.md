@@ -2,6 +2,11 @@
 
 Select text and click **Listen** to hear it read aloud on Windows 11. SeTalk uses offline Windows voices and stays in your system tray.
 
+<p>
+  <img src="docs/listen.png" alt="Listen button beside a selection" width="170">
+  <img src="docs/player.png" alt="Floating playback controls with pause, progress and stop" width="238">
+</p>
+
 ## Get started
 
 1. [Download SeTalk.exe](https://github.com/krithikvarshan1/setalk/releases/latest/download/SeTalk.exe) and save it somewhere you plan to keep it. There is no installer.
@@ -12,6 +17,13 @@ Select text and click **Listen** to hear it read aloud on Windows 11. SeTalk use
 Closing the settings window leaves SeTalk running. Click the purple waveform in the system tray to reopen it. Right-click the icon for playback controls or **Exit SeTalk**. **Start with Windows** is optional and off by default.
 
 The executable is unsigned. Windows SmartScreen may warn about an unfamiliar publisher. Verify the SHA-256 hash on the release page or build it yourself below.
+
+<details>
+<summary>See voice and reading speed settings</summary>
+
+<img src="docs/settings.png" alt="SeTalk settings with a voice sample, speed slider, automatic popup and startup options" width="464">
+
+</details>
 
 ## If the popup doesn't appear
 
@@ -45,6 +57,8 @@ On an interactive Windows desktop with a desktop voice installed, exit any runni
 dotnet build tests/Windows -c Release
 .\tests\Windows\bin\Release\net48\WindowsTests.exe
 ```
+
+The Windows workflow adds `--exercise-mouse` on its isolated runner to drag across the text and click Listen. The standard local test leaves your pointer alone.
 
 ## Contributors
 
