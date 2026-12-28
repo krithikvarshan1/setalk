@@ -1,0 +1,30 @@
+name: Windows build and smoke test
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: windows-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - name: Test passage splitting and popup placement
+        run: dotnet run --project tests/Logic -c Release
+      - name: Build Windows app and tests
+        run: dotnet build tests/Windows -c Release
+      - name: Verify selection, popup focus and Windows speech
+        run: ./tests/Windows/bin/Release/net48/WindowsTests.exe
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Windows-renderings
+          path: artifacts/*.png
+      - uses: actions/upload-artifact@v4
+        with:
+          name: SeTalk-Windows
+          path: src/SeTalk/bin/Release/net48/SeTalk.exe
